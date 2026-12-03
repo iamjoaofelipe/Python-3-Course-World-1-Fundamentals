@@ -8,3 +8,4 @@ if city.strip().lower().startswith("holy"):
     print("The city name starts with holy.")
 else:
     print("The city name is not holy.")
+    
